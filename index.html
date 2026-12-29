@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="style.css">
+
+<header>
+  <b>Welcome.</b>
+  <div>
+    <button onclick="gantiTema()">☀️</button>
+    <button onclick="bukaMenu()">☰</button>
+  </div>
+  <nav id="menu">
+    <a href="#" onclick="pindah('beranda'); return false">Beranda</a>
+    <a href="#" onclick="pindah('tentang'); return false">Tentang</a>
+    <a href="#" onclick="pindah('lagu'); return false">Lagu Favorit</a>
+    <a href="#" onclick="pindah('game'); return false">Thought</a>
+  </nav>
+</header>
+
+<main id="beranda" class="halaman aktif">
+  <h1>hai welcome my website</h1>
+  <h2><span id="ketik"></span>|</h2>
+  <p>Halo! selamat datang .</p>
+  <a class="tombol isi" href="#" onclick="pindah('game'); return false">I hate society →</a>
+  <a class="tombol" href="#" onclick="pindah('tentang'); return false">Tentang Aku</a>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTrPugw78SOD9DpCHl6FCDaODQGS8TEAIdPob7by3RBA&s=10=" alt="Violet">
+  <div class="info">🌱 Mulai belajar coding</div>
+  <div class="info">♟️ Suka main catur</div>
+  <div class="info">📺 Penikmat anime</div>
+</main>
+<main id="tentang" class="halaman">
+  <h1>About Me</h1>
+  <p class="motto">"Quiet mind, curious soul."</p>
+
+  <div class="cerita">
+    <img class="foto-samping" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJDZIO0kir4W6oM0QPj06YObNnXNruRUhvQrCcdfo24A&s=10" alt="Hikigaya Hachiman">
+    <p>Just a high school student who loves new things. I'm interested in psychology, economics, sociology, and other social topics. I want to keep growing and become wealthy. I consider myself fairly apathetic, but it doesn't erase my sympathy. I simply want to spend my energy on what truly matters.</p>
+  </div>
+
+  <h3>Interests</h3>
+  <span class=chipp">🧠 Psychology</span>
+  <span class="chip">📈 Economics</span>
+  <span class="chip">👥 Sociology</span>
+
+  <h3>Currently Learning</h3>
+  <div class="info">💻 HTML, CSS & JavaScript</div>
+
+  <h3>Goals</h3>
+  <div class="info">🌱 Keep growing</div>
+  <div class="info">💰 Become wealthy</div>
+</main>
+
+<main id="lagu" class="halaman">
+  <h1>Lagu Favorit 🎵</h1>
+
+  <div class="info lagu">
+    <div class="album">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfijE4IsL0og3oVkOpl67VZBE7wg1ZmDXO0nFEtH7SKX3jBsYdcv0fAmgS&s=10" alt="Album 1">
+      Let down
+    </div>
+    <p>song about emotional exhaustion, emptiness, and feeling disconnected in the endless routine of modern life, yet a small hope of rising again remains..</p>
+    <a href="https://open.spotify.com/track/2fuYa3Lx06QQJAm0MjztKr?si=8BrSZ79OSg-T2Vvy_MdBCg&utm_source=copy-link" target="_blank">▶ Dengarkan</a>
+  </div>
+
+  <div class="info lagu">
+    <div class="album">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Radiohead_Pablo_Honey.png?utm_source=id.wikipedia.orgutm_campaign=index&utm_content=original" alt="Album 2">
+      Creep
+    </div>
+    <p> A raw portrait of insecurity and feeling unworthy of someone who seems too perfect. Beneath the unrequited love lies alienation and the struggle to accept yourself.</p>
+    <a href="https://open.spotify.com/track/70LcF31zb1H0PyJoS1Sx1r?si=WbDiIBPyR3WAb2ARFQt_Fw&utm_source=copy-link" target="_blank">▶ Dengarkan</a>
+  </div>
+</main>
+<main id="game" class="halaman">
+  <h1>Thoughts</h1>
+  <h3>The Hypocrisy of Society and the Moral Rot of Adults</h3>
+
+  <div class="cerita">
+    <img class="foto-samping" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0YBJUxtamsvFkGYJEzxfEcTICuAULmgWPJZhm_V-Kvg&s=10" alt="Yukino">
+    <p>There is something rather amusing</p>
+  </div>
+
+  <details>
+    <summary>Read more</summary>
+    <div class="essay">
+The Hypocrisy of Society and the Moral Rot of Adults
+
+On humanity, pretence, and a world that loves pretending to be good.
+
+There is something rather amusing about human society: almost everyone claims to hate lies, yet so many of them live with lies every single day. They condemn people who do wrong, but secretly do the same things when circumstances work in their favor. They speak about honesty, politeness, morality, and the values of goodness as if these were principles they firmly stood by. However, look at how those principles slowly disappear when confronted with personal interests. It turns out that, for some people, morality is not something they genuinely believe in, but merely a piece of clothing they wear to appear respectable in the eyes of others.
+
+Society is often more concerned with maintaining a moral appearance than actually improving its behavior. Someone may be known as a religious, polite, respected, or highly regarded person, but none of these titles automatically makes them a good human being. There are people who speak eloquently about compassion but never truly care when someone needs help. There are also those who loudly condemn injustice but choose to remain silent when that same injustice is committed by their own group. This phenomenon reveals something rather unfortunate: sometimes, humans do not really care whether they are genuinely good, as long as other people perceive them that way.
+
+And speaking of adults, there is one thing I believe deserves to be questioned: why is age so often considered a measure of maturity? We grow up with the assumption that the older someone becomes, the wiser they must be. However, reality is not always as beautiful as that theory suggests. Many people have lived through decades of life but are still incapable of controlling their egos, admitting their mistakes, respecting different opinions, or treating others decently. They have experience, but not necessarily wisdom. They have age, but not necessarily maturity in their way of thinking. Perhaps we have been too quick to associate growing older with developing character, when in reality, the two are very different things.
+
+What is even more ironic is when some adults use their experience and status as tools to justify their bad behavior. Statements such as "You're still young, you don't understand life yet" are often used not to provide an explanation, but to silence uncomfortable questions. It is as if age grants someone the privilege of always being right. Yet, truth has no age, and a mistake does not automatically become correct simply because it was made by someone older. Experience may provide perspective, but experience that is never reflected upon will only repeat the same mistakes in different ways. Someone can live for sixty years and still carry a mindset that has never evolved since the age of twenty.
+
+However, hypocrisy is not merely an individual problem. The social environment often plays a role in preserving it as well. We live in a society that is sometimes quicker to judge than to understand, more interested in gossip than facts, and more willing to label people than to discover their actual circumstances. One person's mistake can become a topic of discussion for days, while the wrongdoing of someone in power is simply regarded as something ordinary. Moral standards seem to have different prices depending on who commits the offense. If it is committed by an ordinary person, the mistake is considered proof of their bad character. If it is committed by someone influential, suddenly a thousand excuses appear to justify it. This is where we can see that some members of society do not truly hate wrongdoing. They only hate it when the person responsible is someone they dislike or when the wrongdoing brings them no personal benefit.
+
+There is also a culture that considers obedience to be the highest form of goodness. Children must always obey, young people must always remain silent, and those in lower positions are treated as if they have no right to question the decisions of those above them. Yet, respecting someone is not the same as agreeing with everything they do. Respecting parents does not mean considering every decision they make to be correct. Respecting teachers does not mean turning a blind eye to their mistakes. We should be able to distinguish between respect and thoughtless obedience. Because when someone is forbidden from questioning something simply because of the status of the person who said it, what is being protected is not truth, but rather a hierarchy of power.
+
+Nevertheless, it would be far too simplistic to conclude that all adults are bad people or that society as a whole has lost its morality. There are many people who continue trying to be honest even when honesty makes their lives more difficult. There are parents who genuinely try to understand their children, teachers who sincerely educate, and individuals who choose to do what is right even when they receive no recognition whatsoever. They may not always be visible, because genuine kindness often has no stage as large as the one on which wrongdoing is displayed. We must also understand that some people grow up in harsh environments, carrying wounds, limitations, and ways of thinking inherited from previous generations. Understanding the reasons why someone has become the person they are does not mean justifying their behavior. Empathy does not have to erase responsibility.
+
+Perhaps one of humanity's greatest problems is its tendency to believe that it is better than everyone else. We are so quick to notice other people's mistakes, yet so slow to recognize our own. We want to be treated with understanding, but often fail to offer the same understanding to others. We demand honesty, but hide the truth when it threatens our personal comfort. We desire a better world, but are not always willing to become part of the change required to create it. It is as if everyone wants to enjoy the benefits of a morally upright society, but not everyone is willing to bear the responsibility of building one.
+
+In the end, perhaps the world will never become a place completely free from hypocrisy, greed, and personal interests. Human beings carry many contradictions within themselves. We are capable of loving and hurting, understanding and judging, as well as speaking about goodness while doing things that contradict it. However, recognizing the world's flaws should not make us feel entitled to become part of those flaws. Being cynical about reality is not an excuse to lose our humanity. Criticizing hypocrisy does not mean we are free from the possibility of becoming hypocrites ourselves. In fact, those who criticize the flaws of others most harshly should be the ones most willing to examine themselves.
+
+Perhaps we do not have the power to change the entire society, fix every adult, or eliminate every form of injustice. But at the very least, we have control over how we treat other human beings, how we respond to the truth, and whether we are willing to admit our mistakes when we make them. Because the world is not lacking in people who are good at talking about morality. The world simply lacks, far too often, people who are genuinely willing to practice it when no one is watching.
+
+And perhaps that is humanity's greatest irony: we continue to hope for a better world, yet sometimes forget that we ourselves are part of the very world we complain about.
+    </div>
+  </details>
+</main>
+<script src="script.js"></script>
