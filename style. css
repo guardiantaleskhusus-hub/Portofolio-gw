@@ -1,0 +1,53 @@
+body { margin: 0; padding: 16px; font-family: sans-serif; background: #fafafa; color: #111827; }
+body.gelap { background: #0f172a; color: #f1f5f9; }
+header {
+  position: relative; display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 20px; border-radius: 30px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+header button { background: none; border: 0; font-size: 20px; color: inherit; }
+#menu {
+  display: none; position: absolute; top: 65px; right: 0; padding: 16px;
+  border-radius: 16px; background: white; box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+#menu.tampil { display: grid; gap: 14px; }
+#menu a { color: #111827; text-decoration: none; }
+h1 { font-size: 40px; margin: 40px 0 0; }
+h2 { min-height: 30px; }
+p { color: gray; line-height: 1.6; }
+.tombol {
+  display: inline-block; margin: 4px; padding: 12px 18px; border: 1px solid gray;
+  border-radius: 10px; color: inherit; text-decoration: none; font-weight: bold;
+}
+.tombol.isi { background: #111827; color: white; }
+img {
+  display: block; width: 240px; height: 240px; object-fit: cover;
+  border-radius: 50%; margin: 40px auto 20px;
+}
+.info {
+  margin: 10px 0; padding: 16px; border-radius: 14px; font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+.halaman { display: none; }
+.halaman.aktif { display: block; animation: masuk 0.5s ease; }
+@keyframes masuk {
+  from { opacity: 0; transform: translateY(20px); }
+}
+.motto { font-style: italic; }
+.cerita { display: flow-root; text-align: left; }
+.foto-samping {
+  float: right; width: 40%; height: 180px; margin: 0 0 10px 14px;
+  border-radius: 16px;
+}
+.chip {
+  display: inline-block; margin: 4px; padding: 8px 14px;
+  border: 1px solid gray; border-radius: 20px;
+}
+.lagu { display: grid; grid-template-columns: 40% 1fr; gap: 12px; }
+.album img {
+  width: 100%; height: auto; aspect-ratio: 1;
+  border-radius: 12px; margin: 0 0 8px;
+}
+.lagu p { margin: 0; font-weight: normal; }
+.lagu a { grid-column: 1 / -1; text-align: center; color: inherit; }
+.essay { white-space: pre-line; text-align: left; line-height: 1.7; }
+summary { font-weight: bold; margin: 16px 0; }
